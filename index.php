@@ -168,6 +168,7 @@
         <th> Nome </th>
         <th> Peso </th>
         <th> Altura </th>
+        <th> IMC </th>
        </tr>";
  foreach($vetorIMC as $nome => $imc){
   $pesoTemp = $matrizIMC[$nome][0];
@@ -192,6 +193,7 @@ echo"<p> Menor IMC </p>";
         <th> Nome </th>
         <th> Peso </th>
         <th> Altura </th>
+        <th> IMC </th>
        </tr>";
  foreach($vetorIMC as $nome => $imc){
   $pesoTemp = $matrizIMC[$nome][0];
@@ -216,6 +218,7 @@ ksort($vetorIMC);
         <th> Nome </th>
         <th> Peso </th>
         <th> Altura </th>
+        <th> IMC </th>
        </tr>";
  foreach($vetorIMC as $nome => $imc){
   $pesoTemp = $matrizIMC[$nome][0];
@@ -240,6 +243,7 @@ krsort($vetorIMC);
         <th> Nome </th>
         <th> Peso </th>
         <th> Altura </th>
+        <th> IMC </th>
        </tr>";
  foreach($vetorIMC as $nome => $imc){
   $pesoTemp = $matrizIMC[$nome][0];
